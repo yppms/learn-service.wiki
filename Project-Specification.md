@@ -33,7 +33,7 @@ Each book in the collection should have the following fields:
 
 ### Technology
 
-- Node.js + Express
+- Node.js
 - You may choose various web framework: i.e `express`, `hono`, `fastapi`, etc
 
 ---
@@ -42,5 +42,5 @@ Each book in the collection should have the following fields:
 
 Please submit the following:
 
-- Create branch with your name from the repo and push to origin
+- Create branch with your name and push to origin
 - A `README.md` file containing how to install and run the API
